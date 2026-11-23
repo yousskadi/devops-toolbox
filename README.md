@@ -16,6 +16,7 @@ Tout est testé sur un environnement local : WSL2, Docker et un cluster [kind](h
 | [06 · CI/CD](06-ci-cd/) | GitHub Actions, Argo CD | 📋 à venir |
 | [07 · Observabilité](07-observability/) | Prometheus, Grafana, Loki | 📋 à venir |
 | [08 · Cloud](08-cloud/) | AWS, Azure, GCP | 📋 à venir |
+| [09 · Messaging](09-messaging/) | [RabbitMQ](09-messaging/rabbitmq/), Kafka | 🟡 en cours |
 
 📓 [Journal d'apprentissage](journal/) : mes notes datées, ce que j'ai appris et les questions que je me suis posées.
 

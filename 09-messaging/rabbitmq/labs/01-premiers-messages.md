@@ -113,7 +113,7 @@ TOPIC    mots séparés par des points   "commande.fr.payee" ──> binding "co
 
 ## À faire à la prochaine séance
 
-- Publier et lire deux fois avec `ack_requeue_true` pour voir `redelivered` passer à `true`.
-- Pratiquer un exchange fanout et un exchange topic.
+- ~~Publier et lire deux fois avec `ack_requeue_true` pour voir `redelivered` passer à `true`.~~ Fait le 2026-12-04.
+- ~~Pratiquer un exchange fanout~~ (fait le 2026-12-04, voir le journal) et un exchange topic.
 - Mettre en place une DLQ.
 - Questions d'entretien, puis Kafka.

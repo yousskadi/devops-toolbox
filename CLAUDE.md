@@ -25,7 +25,7 @@ Ce fichier garde la mémoire de notre travail, d'une session à l'autre. Claude 
 | Parcours | Où on en est |
 |---|---|
 | Vault (`04-security-secrets/vault/labs/`) | Labs **01 à 03 et bonus OIDC/Keycloak terminés** (2026-11-02). **En pause** depuis le 2026-11-20 (préparation d'entretien). Reprise : lab 04 (secrets dynamiques, base de données). |
-| RabbitMQ (`09-messaging/rabbitmq/labs/`) | Lab 01 presque fini (2026-11-20) : reste à voir `redelivered` via l'API. **Prochaine séance : fanout, topic, DLQ, questions d'entretien**, puis Kafka. |
+| RabbitMQ (`09-messaging/rabbitmq/labs/`) | Lab 01 terminé, fanout et fiabilité vus (2026-12-04 : persistent, ack, publisher confirms, idempotence). **Prochaine séance : topic, DLQ, questions d'entretien**, puis Kafka. |
 
 Les détails de chaque séance sont dans `journal/`.
 

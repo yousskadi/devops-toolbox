@@ -9,3 +9,4 @@ Une note par session : `AAAA-MM-JJ-sujet.md`, avec ce que j'ai appris, les erreu
 | 2026-11-02 | [Vault : lab 03 auth methods](2026-11-02-vault-lab03.md) |
 | 2026-11-02 | [Vault : lab bonus OIDC avec Keycloak](2026-11-02-vault-oidc-keycloak.md) |
 | 2026-11-20 | [RabbitMQ : découverte, lab 01](2026-11-20-rabbitmq-decouverte.md) |
+| 2026-12-04 | [RabbitMQ : fanout et fiabilité](2026-12-04-rabbitmq-fanout-fiabilite.md) |

@@ -25,14 +25,16 @@ Ce fichier garde la mémoire de notre travail, d'une session à l'autre. Claude 
 | Parcours | Où on en est |
 |---|---|
 | Vault (`04-security-secrets/vault/labs/`) | Labs **01 à 03 et bonus OIDC/Keycloak terminés** (2026-11-02). **En pause** depuis le 2026-11-20 (préparation d'entretien). Reprise : lab 04 (secrets dynamiques, base de données). |
-| RabbitMQ (`09-messaging/rabbitmq/labs/`) | Lab 01 terminé, fanout et fiabilité vus (2026-12-04 : persistent, ack, publisher confirms, idempotence). **Prochaine séance : topic, DLQ, questions d'entretien**, puis Kafka. |
+| RabbitMQ (`09-messaging/rabbitmq/labs/`) | Lab 01 terminé, fanout et fiabilité vus (2026-12-04 : persistent, ack, publisher confirms, idempotence). **En pause** depuis le 2026-12-16. Reprise : topic, DLQ, questions d'entretien, puis Kafka. |
+| nftables (`01-linux/nftables/labs/`) | Démarré le 2026-12-16, **priorité** (préparation d'entretien). Plan : 01 briques, 02 pare-feu serveur, 03 sets et fichier, 04 NAT, Docker, k8s. |
 
 Les détails de chaque séance sont dans `journal/`.
 
 ## Façon de travailler (préférences de Youssef)
 
 - **Guider pas à pas** : une étape à la fois, peu de commandes d'un coup et chacune expliquée, puis Youssef les lance et colle la sortie.
-- Faire **prédire** le résultat avant de lancer (✅/❌), puis expliquer les écarts.
+- **Expliquer avant de faire** (décidé le 2026-12-16) : pour chaque notion, ce que c'est, à quoi ça sert, comment ça marche, le piège. Puis la commande, puis on lit la sortie ensemble, puis une question de vérification. Pas de prédiction sur une notion pas encore expliquée.
+- Chaque outil garde une **doc réutilisable** : concepts dans `README.md`, commandes et TIPS dans `cheatsheet.md`, erreurs à éviter dans `troubleshooting.md`.
 - Explications **claires et simples** : une phrase, une analogie, un exemple concret, **l'utilité en prod**.
 - Corriger les réponses avec bienveillance : ✅ juste, 🟡 à nuancer, ❌ faux, avec la bonne explication.
 - Après chaque séance : mettre à jour `journal/`, le `troubleshooting.md` de l'outil et l'avancement, puis commit et push **seulement après accord**.

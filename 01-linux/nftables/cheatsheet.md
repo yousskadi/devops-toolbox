@@ -54,7 +54,8 @@ nft delete table inet lab
 | `udp dport 53` | UDP, port 53 |
 | `ip saddr 10.0.0.5` | IPv4 source |
 | `iifname "eth0"` | Interface d'entrée |
-| `icmp type echo-request` | Ping IPv4 |
+| `icmp type echo-request` | Ping IPv4 (ICMP n'a pas de port : on vise son type) |
+| `icmpv6 type echo-request` | Ping IPv6 : `icmp` seul ne le couvre pas, même dans une table `inet` |
 | `counter` | Compte paquets et octets, continue la lecture |
 | `accept` | Laisse passer, fin de lecture |
 | `drop` | Jette sans répondre, fin de lecture |

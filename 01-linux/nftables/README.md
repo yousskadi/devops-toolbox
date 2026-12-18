@@ -75,6 +75,12 @@ L'ordre compte : un `accept` placé avant un `drop` sur le même port gagne.
 | Ce que voit le client | Il attend jusqu'au timeout (`curl` code 28) | Échec immédiat (`curl` code 7) |
 | Usage | Face à Internet : ne rien révéler | En interne : l'erreur est claire et rapide |
 
+### ICMP n'a pas de port
+
+Les ports existent dans TCP et UDP : ils désignent le programme destinataire. ICMP transporte des messages de contrôle du réseau, sans programme destinataire, donc sans port. On le filtre par son **type** : `echo-request` (8) pour la demande de ping, `echo-reply` (0) pour la réponse.
+
+Dans une table `inet`, `icmp` ne vise que l'IPv4. Le ping IPv6 passe par ICMPv6 : `icmpv6 type echo-request`.
+
 ### Ce que le noyau garde, et pour combien de temps
 
 `nft add ...` écrit dans le noyau, en mémoire. Un redémarrage efface tout. Pour garder les règles, on les écrit dans `/etc/nftables.conf` (lab 03).

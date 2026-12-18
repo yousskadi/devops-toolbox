@@ -51,6 +51,14 @@ Format : **symptôme** → cause → solution. J'ajoute une entrée à chaque er
 - **Solution :** chercher la rule dont le `counter` augmente. Pour une erreur immédiate, utiliser `reject`.
 - **Vu le :** 2026-12-16 (lab 01)
 
+## Après `policy drop`, le serveur ne résout plus les noms
+
+- **Symptôme :** `getent hosts client` lancé **dans le serveur** reste bloqué (`timeout 15 getent ...` renvoie le code 124). Le curl vers le port autorisé marche toujours.
+- **Cause :** la question DNS sort par `output`, mais la réponse revient par `input` depuis le port source 53. Aucune rule ne l'accepte, donc la policy `drop` la jette. Même effet sur `apt-get update` et les appels d'API sortants.
+- **Solution :** autoriser les réponses avec `ct state established,related accept` en haut de la chain (lab 02).
+- **Piège de test :** lancer `getent` dans le client, qui n'a pas de pare-feu, ne prouve rien.
+- **Vu le :** 2026-12-18 (lab 01, exercice 2)
+
 ## Après `nft flush ruleset`, le conteneur ne résout plus les noms
 
 - **Cause :** la commande a effacé `table ip nat` de Docker, qui redirige le DNS interne `127.0.0.11`. `getent hosts client` renvoie le code 2.

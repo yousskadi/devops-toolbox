@@ -26,7 +26,7 @@ Ce fichier garde la mémoire de notre travail, d'une session à l'autre. Claude 
 |---|---|
 | Vault (`04-security-secrets/vault/labs/`) | Labs **01 à 03 et bonus OIDC/Keycloak terminés** (2026-11-02). **En pause** depuis le 2026-11-20 (préparation d'entretien). Reprise : lab 04 (secrets dynamiques, base de données). |
 | RabbitMQ (`09-messaging/rabbitmq/labs/`) | Lab 01 terminé, fanout et fiabilité vus (2026-12-04 : persistent, ack, publisher confirms, idempotence). **En pause** depuis le 2026-12-16. Reprise : topic, DLQ, questions d'entretien, puis Kafka. |
-| nftables (`01-linux/nftables/labs/`) | Démarré le 2026-12-16, **priorité** (préparation d'entretien). Plan : 01 briques, 02 pare-feu serveur, 03 sets et fichier, 04 NAT, Docker, k8s. |
+| nftables (`01-linux/nftables/labs/`) | Démarré le 2026-12-16, **priorité** (préparation d'entretien). **Lab 01 terminé** (2026-12-18). Reprise : lab 02 (pare-feu serveur, `ct state`). Plan : 02 pare-feu serveur, 03 sets et fichier, 04 NAT, Docker, k8s. |
 
 Les détails de chaque séance sont dans `journal/`.
 

@@ -252,6 +252,10 @@ docker network rm nft-lab
 2. Passe la policy de la chain à `drop` : `nft chain inet lab input '{ policy drop ; }'`. Que deviennent le curl et le ping ? Pourquoi ?
 3. Ajoute une rule `counter` seule (sans verdict) en haut de la chain. Que compte-t-elle ?
 
-## Ce que je retiens (à remplir en fin de séance)
+## Ce que je retiens (séance du 2026-12-18)
 
--
+- Une table contient des chains, et une chain contient des rules.
+- Le hook est le point de passage où la chain est branchée. Il décide quels paquets elle voit : `input` pour ce qui arrive vers la machine.
+- `drop` jette sans répondre et le client attend (curl code 28). `reject` répond un refus et le client échoue tout de suite (curl code 7).
+- La première rule qui a un verdict gagne. `insert` met en haut, `add` en bas. On supprime une rule par son handle.
+- `policy drop` sur `input` bloque aussi les réponses aux demandes de la machine, comme le DNS.
